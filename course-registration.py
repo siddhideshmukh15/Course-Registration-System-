@@ -16,7 +16,8 @@ while True:
     print("2. Register Course")
     print("3. View Registration")
     print("4. Search Course")
-    print("5. Exit")
+    print("5. Drop Course")
+    print("6. Exit")
 
     choice =input("Enter your choice:")
 
@@ -51,7 +52,16 @@ while True:
             if not found:
                 print("Course not found!")
 
-    elif choice == "5":
+    elif choice=="7":
+        course_name=input("Enter course nam eto drop.")
+        if course_name in selected:
+            selected.remove(course_name)
+            print("Course dropped successfully!")
+
+        else:
+            print("Course is not registered!")
+
+    elif choice == "6":
         print("Thank you!")
         break
 
