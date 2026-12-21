@@ -1,29 +1,30 @@
 # Course Registration System
 
-## About the Project
-The Course Registration System is a beginner-friendly Python project
-that allows students to view available courses, register for courses,
-and check their registered courses.
-It also provides a search option to find a particular course.
+Description
 
-## Features
+The Course Registration System is a simple Python-based project that allows students to view available courses, register for courses, drop registered courses, and manage their course registrations.
 
-1. **Show Courses** – Displays all available courses with their credits.
-2. **Register Course** – Allows students to register for a course.
-3. **View Registration** – Displays the student's name and registered courses.
-4. **Search Course** – Allows students to search for a course by its name.
+Features
 
+- Display available courses.
+- Register for a course.
+- View registered courses.
+- Drop a registered course.
+- Check course details.
+- Prevent duplicate course registration.
+- Display registration confirmation.
+- Exit the system.
 
-## Technologies Used
+Concepts Learned
 
-- Python
-- Dictionaries
+- Python basics
+- Variables and data types
+- Conditional statements
+- Loops
 - Lists
-- While Loop
-- For Loop
-- If-Else Conditions
-- Input and Output Functions
+- Functions
+- User input and output
 
-##Author 
+Author
+
 Siddhi Deshmukh 
-
